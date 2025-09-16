@@ -1,0 +1,38 @@
+:root{
+  --accent:#0b74ff;
+  --muted:#6b7280;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:#0f172a}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.site-header{background:transparent;padding:12px 0}
+.site-header .container{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.nav a{margin-left:18px;color:#0f172a;text-decoration:none}
+.hero{display:flex;gap:20px;padding:40px 24px}
+.hero-left{flex:1}
+.hero-right{width:320px}
+.lead{color:var(--muted);font-size:1.05rem}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);margin-left:8px}
+.meta-list{list-style:none;padding:0;margin-top:16px}
+.meta-list li{margin:6px 0;color:var(--muted)}
+.page{padding:32px 24px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.skills li{background:var(--card);padding:8px 12px;border-radius:8px;box-shadow:0 4px 10px rgba(2,6,23,0.04)}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.project{background:var(--card);padding:16px;border-radius:10px}
+.edu-table{width:100%;border-collapse:collapse;margin-top:10px}
+.edu-table th,.edu-table td{border:1px solid #e6eef8;padding:8px;text-align:left}
+.site-footer{padding:20px 0;text-align:center;color:var(--muted)}
+.contact-form{max-width:600px}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6eef8}
+.contact-form button{margin-top:8px}
+@media(max-width:800px){
+  .hero{flex-direction:column}
+  .hero-right{width:100%}
+  .site-header .container{flex-direction:column;gap:12px}
+}
